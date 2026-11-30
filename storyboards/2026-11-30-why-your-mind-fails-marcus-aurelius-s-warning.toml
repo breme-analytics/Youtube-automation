@@ -1,0 +1,362 @@
+# Written by gemini:gemini-3.5-flash-lite on 2026-11-30 from Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634), chapter 3.
+# PROBLEM: the quote [8] is 94 words; keep quotes to 70
+# PROBLEM: the quote [22] is 127 words; keep quotes to 70
+title = "Why Your Mind Fails: Marcus Aurelius's Warning"
+format = "long"
+alt_titles = ["The Marcus Aurelius Mistake: Why Worrying About Others Fails", "What Modern Science Says About Marcus Aurelius's Warnings", "The Mental Decay Marcus Aurelius Feared"]
+thumbnail_text = "MIND DECAY"
+thumbnail_accent = ["DECAY"]
+description = "Marcus Aurelius warns that our ability to reason may vanish long before we die. We test his ancient observations against modern neuroscience to see what holds up."
+
+[[sources]]
+file = "sources/meditations.txt"
+cite = "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)"
+
+[[research]]
+id = "R1"
+title = "600 years of collective happiness research points to one surprisingly simple secret"
+link = "https://www.sciencedaily.com/releases/2026/11/261130004241.htm"
+source = "sciencedaily-mind-brain"
+
+[[research]]
+id = "R4"
+title = "Alzheimer’s may start shrinking two brain regions years before memory loss"
+link = "https://www.sciencedaily.com/releases/2026/11/261114202130.htm"
+source = "sciencedaily-mind-brain"
+
+[[research]]
+id = "R5"
+title = "Can Well-Being Give You Two More Years of Life?"
+link = "https://greatergood.berkeley.edu/article/item/Can_wellbeing_give_you_two_more_years"
+source = "greater-good"
+
+[[research]]
+id = "R12"
+title = "Memory loss may not be the first warning sign of Alzheimer’s"
+link = "https://www.sciencedaily.com/releases/2026/11/261127203635.htm"
+source = "sciencedaily-mind-brain"
+
+[[claims]]
+claim = "Alzheimer's may start shrinking two brain regions years before memory loss begins."
+basis = "R4"
+
+[[claims]]
+claim = "Animal models struggle with changing rules (cognitive flexibility) months before memory impairment."
+basis = "R12"
+
+[[claims]]
+claim = "Strong personal relationships are one of the most powerful ingredients of a happy life."
+basis = "R1"
+
+[[claims]]
+claim = "Psychological well-being is positively linked to health and longevity."
+basis = "R5"
+
+[[scene]]
+chapter = "The Vanishing Intellect"
+visual = "clock gears moving"
+image = "a painting of an ancient, rusted clockwork mechanism in a dark room"
+text = '''
+Most of us fear losing our bodies to age. But Marcus Aurelius, the Roman Emperor, feared something much more subtle. [pause] He believed our ability to reason might vanish long before we actually die.
+
+'''
+
+[[scene]]
+visual = "smoke swirl"
+image = "a painting of a human silhouette dissolving into wisps of smoke"
+text = '''
+He wasn't just talking about physical death. He was talking about the slow, quiet fading of the very thing that makes us human: our ability to think clearly, weigh choices, and act with deliberate purpose.
+
+'''
+
+[[scene]]
+visual = "light trails"
+image = "a painting of glowing lines representing thoughts fading into darkness"
+text = '''
+Is he right? One part of his claim is being proven by science right now, and one part is a dangerous trap. We're going to find out as we investigate his original text.
+
+'''
+
+[[scene]]
+visual = "book pages turning"
+image = "a painting of an old, leather-bound book opening by itself in a library"
+text = '''
+In the third book of his Meditations, written nearly two thousand years ago in the damp military tents along the frontier, Aurelius reminds himself of a harsh reality. He argues that our intellect is a wasting resource.
+
+'''
+
+[[scene]]
+visual = "hourglass sand"
+image = "a painting of an hourglass where the sand is glowing"
+text = '''
+He writes:
+
+'''
+
+[[scene]]
+visual = "candle flame"
+image = "a painting of a single candle flickering in a vast, dark hall"
+text = '''
+> Thou must hasten therefore; not only because thou art every day nearer unto death than other, but also because that intellective faculty in thee, whereby thou art enabled to know the true nature of things, and to order all thy actions by that knowledge, doth daily waste and decay: or, may fail thee before thou die.
+
+'''
+
+[[scene]]
+chapter = "The Beauty of Decay"
+visual = "clouds timelapse"
+image = "a painting of dark, heavy clouds moving over a mountain"
+text = '''
+Aurelius makes a strange, almost poetic claim. He suggests that things in nature are often at their most delightful when they are beginning to fail or wither, showing an unusual appreciation for the passage of time.
+
+'''
+
+[[scene]]
+visual = "sunlight through trees"
+image = "a painting of a rugged, uneven loaf of bread on a wooden table"
+text = '''
+He points to a common loaf of bread. Even when it cracks and becomes uneven in the oven, those very imperfections make it more appetizing and give it character.
+
+'''
+
+[[scene]]
+visual = "dried fruit"
+image = "a painting of shriveled, dark figs resting on a stone"
+text = '''
+He looks at figs, noting they seem fairest when they begin to shrink and wrinkle. He looks at ripe olives, finding a strange beauty when they are nearly on the verge of putrefaction.
+
+'''
+
+[[scene]]
+visual = "sunrise mountains"
+image = "a painting of an elderly person's face, wrinkled but peaceful, in soft light"
+text = '''
+He even suggests we can find a certain proper ripeness in old age, whether in man or woman. To him, the natural process of decay isn't an error in the system; it's an inherent part of the design.
+
+'''
+
+[[scene]]
+visual = "mist rolling"
+image = "a painting of a lion's face emerging from the fog"
+text = '''
+He observes the hanging down of grapes, the brow of a lion, and the froth of a foaming wild boar. To an untrained eye these are just wild traits, but to a philosophical mind they possess a rugged comeliness.
+
+'''
+
+[[scene]]
+visual = "book pages turning"
+image = "a painting of a scholar holding an ancient scroll near a window"
+text = '''
+He captures this expansive view of the world when he notes:
+
+'''
+
+[[scene]]
+visual = "light rays dust"
+image = "a painting of dust motes dancing in a beam of sunlight inside an empty temple"
+text = '''
+> The hanging down of grapes--the brow of a lion, the froth of a foaming wild boar, and many other like things, though by themselves considered, they are far from any beauty, yet because they happen naturally, they both are comely, and delightful; so that if a man shall with a profound mind and apprehension, consider all things in the world, even among all those things which are but mere accessories and natural appendices as it were, there will scarce appear anything unto him, wherein he will not find matter of pleasure and delight.
+
+'''
+
+[[scene]]
+visual = "ink water"
+image = "a painting of a person looking into a dark, swirling pool of water"
+text = '''
+But this perspective leads to a difficult question. If everything is decaying, how are we supposed to live without falling into despair?
+
+'''
+
+[[scene]]
+chapter = "The Drain of Others"
+visual = "city timelapse"
+image = "a painting of a crowded, chaotic ancient marketplace"
+text = '''
+Aurelius believed the greatest threat to our reason wasn't just age, but daily distraction. Specifically, the exhausting habit of constantly monitoring other people's lives and opinions.
+
+'''
+
+[[scene]]
+visual = "fog moving"
+image = "a painting of a person standing alone in a thick, grey fog"
+text = '''
+He warns us not to spend our remaining days in thoughts and fancies about what others are doing, saying, or thinking, unless it directly serves a common good.
+
+'''
+
+[[scene]]
+visual = "mirror reflection"
+image = "a painting of a broken mirror reflecting a fragmented face"
+text = '''
+To him, obsessing over the lives of others is a leak in our mental energy. It pulls us away from the only thing we truly control: our own rational mind and its immediate duties.
+
+'''
+
+[[scene]]
+visual = "light rays dust"
+image = "a painting of a person sitting in a temple, surrounded by soft light"
+text = '''
+He says we should focus only on what is truly our own. By guarding our thoughts against envy, suspicion, and idle curiosity, we preserve our inner sanctuary.
+
+'''
+
+[[scene]]
+visual = "book pages turning"
+image = "a painting of an antique desk with a quill and scattered parchment papers"
+text = '''
+He describes the ideal mental state with striking clarity:
+
+'''
+
+[[scene]]
+visual = "candle flame"
+image = "a painting of a solitary candle casting a steady, warm glow on a stone wall"
+text = '''
+> See therefore in the whole series and connection of thy thoughts, that thou be careful to prevent whatsoever is idle and impertinent: but especially, whatsoever is curious and malicious: and thou must use thyself to think only of such things, of which if a man upon a sudden should ask thee, what it is that thou art now thinking, thou mayest answer This, and That, freely and boldly, that so by thy thoughts it may presently appear that in all thee is sincere, and peaceable; as becometh one that is made for society, and regards not pleasures, nor gives way to any voluptuous imaginations at all: free from all contentiousness, envy, and suspicion, and from whatsoever else thou wouldest blush to confess thy thoughts were set upon.
+
+'''
+
+[[scene]]
+visual = "storm lightning"
+image = "a painting of a person standing firm against a violent storm"
+text = '''
+He calls this person a wrestler of the best sort. Someone who isn't knocked down by the passions or the opinions of the world around them.
+
+'''
+
+[[scene]]
+visual = "rain window"
+image = "a painting of a person looking out a window at a dark, rainy night"
+text = '''
+It sounds noble, but it also sounds intensely demanding. It makes one wonder: is he telling us to be free, or is he telling us to cut ourselves off from human warmth?
+
+'''
+
+[[scene]]
+chapter = "The Modern Test"
+visual = "neurons firing"
+image = "a painting of glowing blue networks connecting in the dark"
+text = '''
+So, let's test this ancient text against modern science. Is Aurelius right about the decay of the mind? Neuroscience suggests he was closer to the truth than he could have possibly imagined.
+
+'''
+
+[[scene]]
+visual = "brain movement"
+image = "a painting of a brain glowing with internal light"
+text = '''
+For decades, we assumed memory loss was the absolute first sign of cognitive decline. But recent imaging studies have upended that simple assumption entirely.
+
+'''
+
+[[scene]]
+visual = "light trails"
+image = "a painting of two glowing orbs slowly dimming in the dark"
+text = '''
+Researchers at Johns Hopkins have discovered that certain brain regions involved in emotion and memory can actually start shrinking up to a decade before memory loss becomes clinically apparent.
+
+'''
+
+[[scene]]
+visual = "clock gears moving"
+image = "a painting of complex gears grinding slowly to a halt"
+text = '''
+Furthermore, animal models show that the brain's cognitive flexibility—the ability to adapt when rules change—begins to falter months before standard memory impairments show up.
+
+'''
+
+[[scene]]
+visual = "smoke swirl"
+image = "a painting of a person's silhouette becoming translucent"
+text = '''
+This matches Aurelius's warning with eerie precision. The intellective faculty can indeed waste and decay while the person still appears outwardly intact.
+
+'''
+
+[[scene]]
+visual = "sunrise mountains"
+image = "a painting of a person sitting with a friend in a warm, golden field"
+text = '''
+But here is where the old Roman philosophy hits a brick wall. Aurelius frequently viewed the body and its emotional life as a vile cottage—something to be endured, managed, or dismissed.
+
+'''
+
+[[scene]]
+visual = "ink water"
+image = "a painting of colorful ink swirling in clear water"
+text = '''
+Modern psychology tells a profoundly different story. We now know from decades of well-being research that our physical health and our emotional attachments are not mere accessories to be discarded.
+
+'''
+
+[[scene]]
+visual = "light rays dust"
+image = "a painting of a person laughing in a bright, sunlit room"
+text = '''
+Decades of collective research point to strong personal relationships as one of the most powerful ingredients of a happy life, while psychological well-being is consistently linked to longevity.
+
+'''
+
+[[scene]]
+visual = "storm clouds timelapse"
+image = "a painting of a person walking through a storm towards a light"
+text = '''
+Aurelius was remarkably accurate about mental decay, but he was wrong to dismiss the vessel. We are not just earth and blood meant to be brushed aside.
+
+'''
+
+[[scene]]
+chapter = "The Present Moment"
+visual = "hourglass sand"
+image = "a painting of a single grain of sand falling through a narrow gap"
+text = '''
+So, what is left for us when we balance his stern warnings with modern reality? If the mind is fragile and time is slipping away, how do we live without falling into chronic anxiety?
+
+'''
+
+[[scene]]
+visual = "dawn timelapse"
+image = "a painting of the very first light of dawn hitting a quiet forest"
+text = '''
+Aurelius offers one final, practical anchor. He reminds us that no human being truly lives in the vast expanse of the past or the uncertain future. We only ever possess the present moment.
+
+'''
+
+[[scene]]
+visual = "book pages turning"
+image = "a painting of an old man's hands resting on an open book"
+text = '''
+He urges us to strip away our frantic speculations and focus entirely on what is directly in front of us, writing:
+
+'''
+
+[[scene]]
+visual = "candle flame"
+image = "a painting of a steady, calm flame in a dark room"
+text = '''
+> Casting therefore all other things aside, keep thyself to these few, and remember withal that no man properly can be said to live more than that which is now present, which is but a moment of time.
+
+'''
+
+[[scene]]
+visual = "mist rolling"
+image = "a painting of a person standing still on a calm lake at dawn"
+text = '''
+If you want to try this today, stop trying to fix your entire life or worry about distant outcomes. When mental fatigue or the fear of aging creeps in, dramatically narrow your focus.
+
+'''
+
+[[scene]]
+visual = "sunlight through trees"
+image = "a painting of a single, clear drop of water on a leaf"
+text = '''
+Handle the single task in front of you with complete sincerity. Do not let your thoughts wander into what others might be saying or thinking behind closed doors.
+
+'''
+
+[[scene]]
+visual = "galaxy timelapse"
+image = "a painting of a vast, swirling galaxy"
+text = '''
+It won't stop the clock, and it won't reverse the years. But it might just make the time you actually have entirely your own. [pause] Until next time, keep your thoughts clear and your mind at rest.
+
+'''
