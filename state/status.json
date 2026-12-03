@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:08:22+00:00",
+  "updated": "2026-12-03T02:51:39+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -25,8 +25,8 @@
       "id": "the-kybalion",
       "cite": "Three Initiates, The Kybalion (1908)",
       "chapters": 15,
-      "made": 3,
-      "left": 12
+      "made": 4,
+      "left": 11
     },
     {
       "id": "as-a-man-thinketh",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 29,
+  "chapters_left": 28,
   "next": {
-    "book": "the-kybalion",
-    "cite": "Three Initiates, The Kybalion (1908)",
-    "chapter": 4,
-    "title": "The All"
+    "book": "as-a-man-thinketh",
+    "cite": "James Allen, As a Man Thinketh (1903)",
+    "chapter": 3,
+    "title": "Effect Of Thought On Health And The Body"
   },
   "videos": [
     {
@@ -250,27 +250,41 @@
     {
       "slug": "2026-11-30-why-your-mind-fails-marcus-aurelius-s-warning",
       "title": "Why Your Mind Fails: Marcus Aurelius's Warning",
-      "status": "posted",
+      "status": "cleaned",
       "book": "meditations",
       "chapter": 3,
       "made_at": "2026-11-30T13:54:06+00:00",
       "issue": 15,
-      "release": "video-2026-11-30-why-your-mind-fails-marcus-aurelius-s-warning",
+      "release": "",
       "youtube_id": "pcv9r24qRNE",
       "publish_at": "2026-12-01T15:00:00+00:00",
       "posted_at": "2026-12-01T15:00:00+00:00",
-      "delete_on": "2026-12-08T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
+      "title": "The Kybalion Explained: The Mistake That Keeps Us Lost",
+      "status": "scheduled",
+      "book": "the-kybalion",
+      "chapter": 4,
+      "made_at": "2026-12-03T02:24:43+00:00",
+      "issue": 16,
+      "release": "video-2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
+      "youtube_id": "DZC4WfBNUdE",
+      "publish_at": "2026-12-04T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 1,
+    "used": 2,
     "budget": 1000,
     "per_video": 120,
     "measured": false,
     "by_workflow": {
-      "produce": 1
+      "produce": 2
     }
   }
 }

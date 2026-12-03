@@ -267,7 +267,7 @@
       "book": "meditations",
       "chapter": 3,
       "storyboard": "storyboards/2026-11-30-why-your-mind-fails-marcus-aurelius-s-warning.toml",
-      "status": "posted",
+      "status": "cleaned",
       "made_at": "2026-11-30T13:54:06+00:00",
       "release_tag": "video-2026-11-30-why-your-mind-fails-marcus-aurelius-s-warning",
       "stored_at": "2026-11-30T14:14:16+00:00",
@@ -276,10 +276,30 @@
       "youtube_id": "pcv9r24qRNE",
       "publish_at": "2026-12-01T15:00:00+00:00",
       "posted_at": "2026-12-01T15:00:00+00:00",
-      "cleaned_at": "",
+      "cleaned_at": "2026-12-03T02:22:14+00:00",
       "notes": [
         "the quote [8] is 94 words; keep quotes to 70",
         "the quote [22] is 127 words; keep quotes to 70",
+        "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
+    },
+    {
+      "slug": "2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
+      "title": "The Kybalion Explained: The Mistake That Keeps Us Lost",
+      "book": "the-kybalion",
+      "chapter": 4,
+      "storyboard": "storyboards/2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost.toml",
+      "status": "scheduled",
+      "made_at": "2026-12-03T02:24:43+00:00",
+      "release_tag": "video-2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
+      "stored_at": "2026-12-03T02:50:30+00:00",
+      "stored_bytes": 643342829,
+      "issue": 16,
+      "youtube_id": "DZC4WfBNUdE",
+      "publish_at": "2026-12-04T15:00:00+00:00",
+      "posted_at": "",
+      "cleaned_at": "",
+      "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"
       ]
     }
