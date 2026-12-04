@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:51:39+00:00",
+  "updated": "2026-12-04T04:19:40+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -279,12 +279,12 @@
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 2,
+    "used": 33,
     "budget": 1000,
-    "per_video": 120,
-    "measured": false,
+    "per_video": 31,
+    "measured": true,
     "by_workflow": {
-      "produce": 2
+      "produce": 33
     }
   }
 }
