@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:19:40+00:00",
+  "updated": "2026-12-05T11:59:42+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -264,7 +264,7 @@
     {
       "slug": "2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
       "title": "The Kybalion Explained: The Mistake That Keeps Us Lost",
-      "status": "scheduled",
+      "status": "posted",
       "book": "the-kybalion",
       "chapter": 4,
       "made_at": "2026-12-03T02:24:43+00:00",
@@ -272,19 +272,19 @@
       "release": "video-2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
       "youtube_id": "DZC4WfBNUdE",
       "publish_at": "2026-12-04T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-04T15:00:00+00:00",
+      "delete_on": "2026-12-11T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 33,
+    "used": 34,
     "budget": 1000,
     "per_video": 31,
     "measured": true,
     "by_workflow": {
-      "produce": 33
+      "produce": 34
     }
   }
 }
