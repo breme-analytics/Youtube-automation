@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:57:16+00:00",
+  "updated": "2026-12-07T14:09:44+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -32,8 +32,8 @@
       "id": "as-a-man-thinketh",
       "cite": "James Allen, As a Man Thinketh (1903)",
       "chapters": 7,
-      "made": 3,
-      "left": 4
+      "made": 4,
+      "left": 3
     },
     {
       "id": "the-way-of-peace",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 28,
+  "chapters_left": 27,
   "next": {
-    "book": "as-a-man-thinketh",
-    "cite": "James Allen, As a Man Thinketh (1903)",
-    "chapter": 3,
-    "title": "Effect Of Thought On Health And The Body"
+    "book": "the-way-of-peace",
+    "cite": "James Allen, The Way of Peace (1907)",
+    "chapter": 4,
+    "title": "The Realization Of Selfless Love"
   },
   "videos": [
     {
@@ -264,27 +264,41 @@
     {
       "slug": "2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
       "title": "The Kybalion Explained: The Mistake That Keeps Us Lost",
-      "status": "posted",
+      "status": "cleaned",
       "book": "the-kybalion",
       "chapter": 4,
       "made_at": "2026-12-03T02:24:43+00:00",
       "issue": 16,
-      "release": "video-2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
+      "release": "",
       "youtube_id": "DZC4WfBNUdE",
       "publish_at": "2026-12-04T15:00:00+00:00",
       "posted_at": "2026-12-04T15:00:00+00:00",
-      "delete_on": "2026-12-11T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
+      "title": "As a Man Thinketh Ch3: When Thoughts Make You Sick",
+      "status": "scheduled",
+      "book": "as-a-man-thinketh",
+      "chapter": 3,
+      "made_at": "2026-12-07T13:39:59+00:00",
+      "issue": 17,
+      "release": "video-2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
+      "youtube_id": "M_1eFtZxmAc",
+      "publish_at": "2026-12-08T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 35,
+    "used": 37,
     "budget": 1000,
     "per_video": 31,
     "measured": true,
     "by_workflow": {
-      "produce": 35
+      "produce": 37
     }
   }
 }

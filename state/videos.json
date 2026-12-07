@@ -289,7 +289,7 @@
       "book": "the-kybalion",
       "chapter": 4,
       "storyboard": "storyboards/2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost.toml",
-      "status": "posted",
+      "status": "cleaned",
       "made_at": "2026-12-03T02:24:43+00:00",
       "release_tag": "video-2026-12-03-the-kybalion-explained-the-mistake-that-keeps-us-lost",
       "stored_at": "2026-12-03T02:50:30+00:00",
@@ -298,6 +298,26 @@
       "youtube_id": "DZC4WfBNUdE",
       "publish_at": "2026-12-04T15:00:00+00:00",
       "posted_at": "2026-12-04T15:00:00+00:00",
+      "cleaned_at": "2026-12-07T13:31:36+00:00",
+      "notes": [
+        "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
+    },
+    {
+      "slug": "2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
+      "title": "As a Man Thinketh Ch3: When Thoughts Make You Sick",
+      "book": "as-a-man-thinketh",
+      "chapter": 3,
+      "storyboard": "storyboards/2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick.toml",
+      "status": "scheduled",
+      "made_at": "2026-12-07T13:39:59+00:00",
+      "release_tag": "video-2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
+      "stored_at": "2026-12-07T14:09:28+00:00",
+      "stored_bytes": 583847042,
+      "issue": 17,
+      "youtube_id": "M_1eFtZxmAc",
+      "publish_at": "2026-12-08T15:00:00+00:00",
+      "posted_at": "",
       "cleaned_at": "",
       "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"
