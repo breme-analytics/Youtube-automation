@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:29:21+00:00",
+  "updated": "2026-12-09T16:47:58+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -278,7 +278,7 @@
     {
       "slug": "2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
       "title": "As a Man Thinketh Ch3: When Thoughts Make You Sick",
-      "status": "scheduled",
+      "status": "posted",
       "book": "as-a-man-thinketh",
       "chapter": 3,
       "made_at": "2026-12-07T13:39:59+00:00",
@@ -286,19 +286,19 @@
       "release": "video-2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
       "youtube_id": "M_1eFtZxmAc",
       "publish_at": "2026-12-08T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-08T15:00:00+00:00",
+      "delete_on": "2026-12-15T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 76,
+    "used": 77,
     "budget": 1000,
     "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 76
+      "produce": 77
     }
   }
 }

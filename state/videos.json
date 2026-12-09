@@ -309,7 +309,7 @@
       "book": "as-a-man-thinketh",
       "chapter": 3,
       "storyboard": "storyboards/2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick.toml",
-      "status": "scheduled",
+      "status": "posted",
       "made_at": "2026-12-07T13:39:59+00:00",
       "release_tag": "video-2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
       "stored_at": "2026-12-07T14:09:28+00:00",
@@ -317,7 +317,7 @@
       "issue": 17,
       "youtube_id": "M_1eFtZxmAc",
       "publish_at": "2026-12-08T15:00:00+00:00",
-      "posted_at": "",
+      "posted_at": "2026-12-08T15:00:00+00:00",
       "cleaned_at": "",
       "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"
