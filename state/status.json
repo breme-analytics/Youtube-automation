@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:47:58+00:00",
+  "updated": "2026-12-10T18:59:38+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -39,8 +39,8 @@
       "id": "the-way-of-peace",
       "cite": "James Allen, The Way of Peace (1907)",
       "chapters": 7,
-      "made": 3,
-      "left": 4
+      "made": 4,
+      "left": 3
     },
     {
       "id": "meditations",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 27,
+  "chapters_left": 26,
   "next": {
-    "book": "the-way-of-peace",
-    "cite": "James Allen, The Way of Peace (1907)",
+    "book": "meditations",
+    "cite": "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)",
     "chapter": 4,
-    "title": "The Realization Of Selfless Love"
+    "title": "Fourth Book"
   },
   "videos": [
     {
@@ -278,27 +278,41 @@
     {
       "slug": "2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
       "title": "As a Man Thinketh Ch3: When Thoughts Make You Sick",
-      "status": "posted",
+      "status": "cleaned",
       "book": "as-a-man-thinketh",
       "chapter": 3,
       "made_at": "2026-12-07T13:39:59+00:00",
       "issue": 17,
-      "release": "video-2026-12-07-as-a-man-thinketh-ch3-when-thoughts-make-you-sick",
+      "release": "",
       "youtube_id": "M_1eFtZxmAc",
       "publish_at": "2026-12-08T15:00:00+00:00",
       "posted_at": "2026-12-08T15:00:00+00:00",
-      "delete_on": "2026-12-15T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
+      "title": "The Love Mistake That Silently Causes Your Suffering",
+      "status": "scheduled",
+      "book": "the-way-of-peace",
+      "chapter": 4,
+      "made_at": "2026-12-10T18:26:20+00:00",
+      "issue": 18,
+      "release": "video-2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
+      "youtube_id": "kcuxJq3bKWE",
+      "publish_at": "2026-12-11T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 77,
+    "used": 79,
     "budget": 1000,
     "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 77
+      "produce": 79
     }
   }
 }
