@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:59:38+00:00",
+  "updated": "2026-12-11T19:38:20+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -292,7 +292,7 @@
     {
       "slug": "2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
       "title": "The Love Mistake That Silently Causes Your Suffering",
-      "status": "scheduled",
+      "status": "posted",
       "book": "the-way-of-peace",
       "chapter": 4,
       "made_at": "2026-12-10T18:26:20+00:00",
@@ -300,19 +300,19 @@
       "release": "video-2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
       "youtube_id": "kcuxJq3bKWE",
       "publish_at": "2026-12-11T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-11T15:00:00+00:00",
+      "delete_on": "2026-12-18T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 79,
+    "used": 123,
     "budget": 1000,
-    "per_video": 36,
+    "per_video": 40,
     "measured": true,
     "by_workflow": {
-      "produce": 79
+      "produce": 123
     }
   }
 }
