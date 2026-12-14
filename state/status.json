@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:47:55+00:00",
+  "updated": "2026-12-14T19:52:35+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -46,8 +46,8 @@
       "id": "meditations",
       "cite": "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)",
       "chapters": 12,
-      "made": 3,
-      "left": 9
+      "made": 4,
+      "left": 8
     },
     {
       "id": "emerson-essays",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 26,
+  "chapters_left": 25,
   "next": {
-    "book": "meditations",
-    "cite": "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)",
-    "chapter": 4,
-    "title": "Fourth Book"
+    "book": "the-kybalion",
+    "cite": "Three Initiates, The Kybalion (1908)",
+    "chapter": 5,
+    "title": "The Mental Universe"
   },
   "videos": [
     {
@@ -292,27 +292,41 @@
     {
       "slug": "2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
       "title": "The Love Mistake That Silently Causes Your Suffering",
-      "status": "posted",
+      "status": "cleaned",
       "book": "the-way-of-peace",
       "chapter": 4,
       "made_at": "2026-12-10T18:26:20+00:00",
       "issue": 18,
-      "release": "video-2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
+      "release": "",
       "youtube_id": "kcuxJq3bKWE",
       "publish_at": "2026-12-11T15:00:00+00:00",
       "posted_at": "2026-12-11T15:00:00+00:00",
-      "delete_on": "2026-12-18T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
+      "title": "Meditations Explained: The Mistake That Ruins Inner Peace",
+      "status": "scheduled",
+      "book": "meditations",
+      "chapter": 4,
+      "made_at": "2026-12-14T19:26:11+00:00",
+      "issue": 19,
+      "release": "video-2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
+      "youtube_id": "IiGl5rj2L9s",
+      "publish_at": "2026-12-15T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 125,
+    "used": 127,
     "budget": 1000,
     "per_video": 40,
     "measured": true,
     "by_workflow": {
-      "produce": 125
+      "produce": 127
     }
   }
 }

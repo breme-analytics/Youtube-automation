@@ -329,7 +329,7 @@
       "book": "the-way-of-peace",
       "chapter": 4,
       "storyboard": "storyboards/2026-12-10-the-love-mistake-that-silently-causes-your-suffering.toml",
-      "status": "posted",
+      "status": "cleaned",
       "made_at": "2026-12-10T18:26:20+00:00",
       "release_tag": "video-2026-12-10-the-love-mistake-that-silently-causes-your-suffering",
       "stored_at": "2026-12-10T18:58:56+00:00",
@@ -338,8 +338,29 @@
       "youtube_id": "kcuxJq3bKWE",
       "publish_at": "2026-12-11T15:00:00+00:00",
       "posted_at": "2026-12-11T15:00:00+00:00",
+      "cleaned_at": "2026-12-14T19:21:34+00:00",
+      "notes": [
+        "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
+    },
+    {
+      "slug": "2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
+      "title": "Meditations Explained: The Mistake That Ruins Inner Peace",
+      "book": "meditations",
+      "chapter": 4,
+      "storyboard": "storyboards/2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace.toml",
+      "status": "scheduled",
+      "made_at": "2026-12-14T19:26:11+00:00",
+      "release_tag": "video-2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
+      "stored_at": "2026-12-14T19:52:21+00:00",
+      "stored_bytes": 523649071,
+      "issue": 19,
+      "youtube_id": "IiGl5rj2L9s",
+      "publish_at": "2026-12-15T15:00:00+00:00",
+      "posted_at": "",
       "cleaned_at": "",
       "notes": [
+        "the quote [1, 2, 3] is 166 words; keep quotes to 70",
         "YouTube: captions file refused (YouTube's automatic captions are used)"
       ]
     }
