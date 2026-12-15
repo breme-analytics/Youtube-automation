@@ -349,7 +349,7 @@
       "book": "meditations",
       "chapter": 4,
       "storyboard": "storyboards/2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace.toml",
-      "status": "scheduled",
+      "status": "posted",
       "made_at": "2026-12-14T19:26:11+00:00",
       "release_tag": "video-2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
       "stored_at": "2026-12-14T19:52:21+00:00",
@@ -357,7 +357,7 @@
       "issue": 19,
       "youtube_id": "IiGl5rj2L9s",
       "publish_at": "2026-12-15T15:00:00+00:00",
-      "posted_at": "",
+      "posted_at": "2026-12-15T15:00:00+00:00",
       "cleaned_at": "",
       "notes": [
         "the quote [1, 2, 3] is 166 words; keep quotes to 70",

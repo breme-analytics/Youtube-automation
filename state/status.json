@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:52:35+00:00",
+  "updated": "2026-12-15T23:10:35+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -306,7 +306,7 @@
     {
       "slug": "2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
       "title": "Meditations Explained: The Mistake That Ruins Inner Peace",
-      "status": "scheduled",
+      "status": "posted",
       "book": "meditations",
       "chapter": 4,
       "made_at": "2026-12-14T19:26:11+00:00",
@@ -314,19 +314,19 @@
       "release": "video-2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
       "youtube_id": "IiGl5rj2L9s",
       "publish_at": "2026-12-15T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-15T15:00:00+00:00",
+      "delete_on": "2026-12-22T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 127,
+    "used": 159,
     "budget": 1000,
-    "per_video": 40,
+    "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 127
+      "produce": 159
     }
   }
 }
