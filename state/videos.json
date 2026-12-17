@@ -349,7 +349,7 @@
       "book": "meditations",
       "chapter": 4,
       "storyboard": "storyboards/2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace.toml",
-      "status": "posted",
+      "status": "cleaned",
       "made_at": "2026-12-14T19:26:11+00:00",
       "release_tag": "video-2026-12-14-meditations-explained-the-mistake-that-ruins-inner-peace",
       "stored_at": "2026-12-14T19:52:21+00:00",
@@ -358,10 +358,30 @@
       "youtube_id": "IiGl5rj2L9s",
       "publish_at": "2026-12-15T15:00:00+00:00",
       "posted_at": "2026-12-15T15:00:00+00:00",
-      "cleaned_at": "",
+      "cleaned_at": "2026-12-17T09:54:58+00:00",
       "notes": [
         "the quote [1, 2, 3] is 166 words; keep quotes to 70",
         "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
+    },
+    {
+      "slug": "2026-12-17-the-kybalion-explained-why-reality-might-be-mental",
+      "title": "The Kybalion Explained: Why Reality Might Be Mental",
+      "book": "the-kybalion",
+      "chapter": 5,
+      "storyboard": "storyboards/2026-12-17-the-kybalion-explained-why-reality-might-be-mental.toml",
+      "status": "failed",
+      "made_at": "2026-12-17T09:58:34+00:00",
+      "release_tag": "",
+      "stored_at": "",
+      "stored_bytes": 0,
+      "issue": 0,
+      "youtube_id": "",
+      "publish_at": "",
+      "posted_at": "",
+      "cleaned_at": "",
+      "notes": [
+        "StockError: Pixabay search failed (500): <html>\r\n<head><title>500 Internal Server Error</title></head>\r\n<body>\r\n<center><h1>500 Internal Server Error</h1></center>\r\n<hr><center>nginx/1.31.8</center>\r\n</body>\r\n</html>\r\n"
       ]
     }
   ]
