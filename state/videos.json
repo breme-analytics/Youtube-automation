@@ -383,6 +383,26 @@
       "notes": [
         "StockError: Pixabay search failed (500): <html>\r\n<head><title>500 Internal Server Error</title></head>\r\n<body>\r\n<center><h1>500 Internal Server Error</h1></center>\r\n<hr><center>nginx/1.31.8</center>\r\n</body>\r\n</html>\r\n"
       ]
+    },
+    {
+      "slug": "2026-12-21-the-kybalion-mistake-that-warps-reality",
+      "title": "The Kybalion Mistake That Warps Reality",
+      "book": "the-kybalion",
+      "chapter": 5,
+      "storyboard": "storyboards/2026-12-21-the-kybalion-mistake-that-warps-reality.toml",
+      "status": "scheduled",
+      "made_at": "2026-12-21T10:48:34+00:00",
+      "release_tag": "video-2026-12-21-the-kybalion-mistake-that-warps-reality",
+      "stored_at": "2026-12-21T11:13:47+00:00",
+      "stored_bytes": 531075448,
+      "issue": 20,
+      "youtube_id": "7c-BS2aJYHg",
+      "publish_at": "2026-12-22T15:00:00+00:00",
+      "posted_at": "",
+      "cleaned_at": "",
+      "notes": [
+        "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
     }
   ]
 }
