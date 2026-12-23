@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:17:03+00:00",
+  "updated": "2026-12-23T10:05:03+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -320,7 +320,7 @@
     {
       "slug": "2026-12-21-the-kybalion-mistake-that-warps-reality",
       "title": "The Kybalion Mistake That Warps Reality",
-      "status": "scheduled",
+      "status": "posted",
       "book": "the-kybalion",
       "chapter": 5,
       "made_at": "2026-12-21T10:48:34+00:00",
@@ -328,19 +328,19 @@
       "release": "video-2026-12-21-the-kybalion-mistake-that-warps-reality",
       "youtube_id": "7c-BS2aJYHg",
       "publish_at": "2026-12-22T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-22T15:00:00+00:00",
+      "delete_on": "2026-12-29T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 212,
+    "used": 213,
     "budget": 1000,
     "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 212
+      "produce": 213
     }
   }
 }
