@@ -390,7 +390,7 @@
       "book": "the-kybalion",
       "chapter": 5,
       "storyboard": "storyboards/2026-12-21-the-kybalion-mistake-that-warps-reality.toml",
-      "status": "posted",
+      "status": "cleaned",
       "made_at": "2026-12-21T10:48:34+00:00",
       "release_tag": "video-2026-12-21-the-kybalion-mistake-that-warps-reality",
       "stored_at": "2026-12-21T11:13:47+00:00",
@@ -399,6 +399,26 @@
       "youtube_id": "7c-BS2aJYHg",
       "publish_at": "2026-12-22T15:00:00+00:00",
       "posted_at": "2026-12-22T15:00:00+00:00",
+      "cleaned_at": "2026-12-24T10:27:02+00:00",
+      "notes": [
+        "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
+    },
+    {
+      "slug": "2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
+      "title": "The Achievement Mistake That Keeps You Stuck",
+      "book": "as-a-man-thinketh",
+      "chapter": 5,
+      "storyboard": "storyboards/2026-12-24-the-achievement-mistake-that-keeps-you-stuck.toml",
+      "status": "scheduled",
+      "made_at": "2026-12-24T10:31:00+00:00",
+      "release_tag": "video-2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
+      "stored_at": "2026-12-24T10:56:31+00:00",
+      "stored_bytes": 531251977,
+      "issue": 21,
+      "youtube_id": "ebkb3FrIVJc",
+      "publish_at": "2026-12-25T15:00:00+00:00",
+      "posted_at": "",
       "cleaned_at": "",
       "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"

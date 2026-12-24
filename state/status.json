@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:05:03+00:00",
+  "updated": "2026-12-24T10:56:53+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -32,8 +32,8 @@
       "id": "as-a-man-thinketh",
       "cite": "James Allen, As a Man Thinketh (1903)",
       "chapters": 7,
-      "made": 4,
-      "left": 3
+      "made": 5,
+      "left": 2
     },
     {
       "id": "the-way-of-peace",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 24,
+  "chapters_left": 23,
   "next": {
-    "book": "as-a-man-thinketh",
-    "cite": "James Allen, As a Man Thinketh (1903)",
+    "book": "the-way-of-peace",
+    "cite": "James Allen, The Way of Peace (1907)",
     "chapter": 5,
-    "title": "The Thought-Factor In Achievement"
+    "title": "Entering Into The Infinite"
   },
   "videos": [
     {
@@ -320,27 +320,41 @@
     {
       "slug": "2026-12-21-the-kybalion-mistake-that-warps-reality",
       "title": "The Kybalion Mistake That Warps Reality",
-      "status": "posted",
+      "status": "cleaned",
       "book": "the-kybalion",
       "chapter": 5,
       "made_at": "2026-12-21T10:48:34+00:00",
       "issue": 20,
-      "release": "video-2026-12-21-the-kybalion-mistake-that-warps-reality",
+      "release": "",
       "youtube_id": "7c-BS2aJYHg",
       "publish_at": "2026-12-22T15:00:00+00:00",
       "posted_at": "2026-12-22T15:00:00+00:00",
-      "delete_on": "2026-12-29T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
+      "title": "The Achievement Mistake That Keeps You Stuck",
+      "status": "scheduled",
+      "book": "as-a-man-thinketh",
+      "chapter": 5,
+      "made_at": "2026-12-24T10:31:00+00:00",
+      "issue": 21,
+      "release": "video-2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
+      "youtube_id": "ebkb3FrIVJc",
+      "publish_at": "2026-12-25T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 213,
+    "used": 215,
     "budget": 1000,
     "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 213
+      "produce": 215
     }
   }
 }
