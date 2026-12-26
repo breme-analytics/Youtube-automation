@@ -410,7 +410,7 @@
       "book": "as-a-man-thinketh",
       "chapter": 5,
       "storyboard": "storyboards/2026-12-24-the-achievement-mistake-that-keeps-you-stuck.toml",
-      "status": "scheduled",
+      "status": "posted",
       "made_at": "2026-12-24T10:31:00+00:00",
       "release_tag": "video-2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
       "stored_at": "2026-12-24T10:56:31+00:00",
@@ -418,7 +418,7 @@
       "issue": 21,
       "youtube_id": "ebkb3FrIVJc",
       "publish_at": "2026-12-25T15:00:00+00:00",
-      "posted_at": "",
+      "posted_at": "2026-12-25T15:00:00+00:00",
       "cleaned_at": "",
       "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"

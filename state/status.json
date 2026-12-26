@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:37:17+00:00",
+  "updated": "2026-12-26T10:03:16+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -334,7 +334,7 @@
     {
       "slug": "2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
       "title": "The Achievement Mistake That Keeps You Stuck",
-      "status": "scheduled",
+      "status": "posted",
       "book": "as-a-man-thinketh",
       "chapter": 5,
       "made_at": "2026-12-24T10:31:00+00:00",
@@ -342,19 +342,19 @@
       "release": "video-2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
       "youtube_id": "ebkb3FrIVJc",
       "publish_at": "2026-12-25T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-25T15:00:00+00:00",
+      "delete_on": "2027-01-01T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 246,
+    "used": 247,
     "budget": 1000,
     "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 246
+      "produce": 247
     }
   }
 }
