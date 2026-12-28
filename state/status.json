@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T10:20:06+00:00",
+  "updated": "2026-12-28T12:05:15+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -39,8 +39,8 @@
       "id": "the-way-of-peace",
       "cite": "James Allen, The Way of Peace (1907)",
       "chapters": 7,
-      "made": 4,
-      "left": 3
+      "made": 5,
+      "left": 2
     },
     {
       "id": "meditations",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 23,
+  "chapters_left": 22,
   "next": {
-    "book": "the-way-of-peace",
-    "cite": "James Allen, The Way of Peace (1907)",
+    "book": "meditations",
+    "cite": "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)",
     "chapter": 5,
-    "title": "Entering Into The Infinite"
+    "title": "Fifth Book"
   },
   "videos": [
     {
@@ -334,27 +334,41 @@
     {
       "slug": "2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
       "title": "The Achievement Mistake That Keeps You Stuck",
-      "status": "posted",
+      "status": "cleaned",
       "book": "as-a-man-thinketh",
       "chapter": 5,
       "made_at": "2026-12-24T10:31:00+00:00",
       "issue": 21,
-      "release": "video-2026-12-24-the-achievement-mistake-that-keeps-you-stuck",
+      "release": "",
       "youtube_id": "ebkb3FrIVJc",
       "publish_at": "2026-12-25T15:00:00+00:00",
       "posted_at": "2026-12-25T15:00:00+00:00",
-      "delete_on": "2027-01-01T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
+      "title": "The Selfish Mind Mistake That Keeps You Anxious",
+      "status": "scheduled",
+      "book": "the-way-of-peace",
+      "chapter": 5,
+      "made_at": "2026-12-28T11:40:09+00:00",
+      "issue": 22,
+      "release": "video-2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
+      "youtube_id": "UwnEM91INNk",
+      "publish_at": "2026-12-29T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 248,
+    "used": 250,
     "budget": 1000,
     "per_video": 36,
     "measured": true,
     "by_workflow": {
-      "produce": 248
+      "produce": 250
     }
   }
 }
