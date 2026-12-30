@@ -430,7 +430,7 @@
       "book": "the-way-of-peace",
       "chapter": 5,
       "storyboard": "storyboards/2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious.toml",
-      "status": "scheduled",
+      "status": "posted",
       "made_at": "2026-12-28T11:40:09+00:00",
       "release_tag": "video-2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
       "stored_at": "2026-12-28T12:04:52+00:00",
@@ -438,7 +438,7 @@
       "issue": 22,
       "youtube_id": "UwnEM91INNk",
       "publish_at": "2026-12-29T15:00:00+00:00",
-      "posted_at": "",
+      "posted_at": "2026-12-29T15:00:00+00:00",
       "cleaned_at": "",
       "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"

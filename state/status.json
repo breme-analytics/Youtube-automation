@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:01:18+00:00",
+  "updated": "2026-12-30T10:47:55+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -348,7 +348,7 @@
     {
       "slug": "2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
       "title": "The Selfish Mind Mistake That Keeps You Anxious",
-      "status": "scheduled",
+      "status": "posted",
       "book": "the-way-of-peace",
       "chapter": 5,
       "made_at": "2026-12-28T11:40:09+00:00",
@@ -356,19 +356,19 @@
       "release": "video-2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
       "youtube_id": "UwnEM91INNk",
       "publish_at": "2026-12-29T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2026-12-29T15:00:00+00:00",
+      "delete_on": "2027-01-05T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 281,
+    "used": 282,
     "budget": 1000,
     "per_video": 33,
     "measured": true,
     "by_workflow": {
-      "produce": 281
+      "produce": 282
     }
   }
 }
