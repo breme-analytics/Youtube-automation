@@ -430,7 +430,7 @@
       "book": "the-way-of-peace",
       "chapter": 5,
       "storyboard": "storyboards/2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious.toml",
-      "status": "posted",
+      "status": "cleaned",
       "made_at": "2026-12-28T11:40:09+00:00",
       "release_tag": "video-2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
       "stored_at": "2026-12-28T12:04:52+00:00",
@@ -439,6 +439,26 @@
       "youtube_id": "UwnEM91INNk",
       "publish_at": "2026-12-29T15:00:00+00:00",
       "posted_at": "2026-12-29T15:00:00+00:00",
+      "cleaned_at": "2026-12-31T10:59:58+00:00",
+      "notes": [
+        "YouTube: captions file refused (YouTube's automatic captions are used)"
+      ]
+    },
+    {
+      "slug": "2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted",
+      "title": "The Stoic Morning Mistake That Keeps You Exhausted",
+      "book": "meditations",
+      "chapter": 5,
+      "storyboard": "storyboards/2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted.toml",
+      "status": "scheduled",
+      "made_at": "2026-12-31T11:11:06+00:00",
+      "release_tag": "video-2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted",
+      "stored_at": "2026-12-31T11:35:44+00:00",
+      "stored_bytes": 597917842,
+      "issue": 23,
+      "youtube_id": "CdtN-WrKyZc",
+      "publish_at": "2027-01-01T15:00:00+00:00",
+      "posted_at": "",
       "cleaned_at": "",
       "notes": [
         "YouTube: captions file refused (YouTube's automatic captions are used)"

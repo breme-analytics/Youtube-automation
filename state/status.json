@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:47:55+00:00",
+  "updated": "2026-12-31T11:36:01+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -46,8 +46,8 @@
       "id": "meditations",
       "cite": "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)",
       "chapters": 12,
-      "made": 4,
-      "left": 8
+      "made": 5,
+      "left": 7
     },
     {
       "id": "emerson-essays",
@@ -57,12 +57,12 @@
       "left": 0
     }
   ],
-  "chapters_left": 22,
+  "chapters_left": 21,
   "next": {
-    "book": "meditations",
-    "cite": "Marcus Aurelius, Meditations (translated by Meric Casaubon, 1634)",
-    "chapter": 5,
-    "title": "Fifth Book"
+    "book": "the-kybalion",
+    "cite": "Three Initiates, The Kybalion (1908)",
+    "chapter": 6,
+    "title": "The Divine Paradox"
   },
   "videos": [
     {
@@ -348,27 +348,41 @@
     {
       "slug": "2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
       "title": "The Selfish Mind Mistake That Keeps You Anxious",
-      "status": "posted",
+      "status": "cleaned",
       "book": "the-way-of-peace",
       "chapter": 5,
       "made_at": "2026-12-28T11:40:09+00:00",
       "issue": 22,
-      "release": "video-2026-12-28-the-selfish-mind-mistake-that-keeps-you-anxious",
+      "release": "",
       "youtube_id": "UwnEM91INNk",
       "publish_at": "2026-12-29T15:00:00+00:00",
       "posted_at": "2026-12-29T15:00:00+00:00",
-      "delete_on": "2027-01-05T15:00:00+00:00"
+      "delete_on": ""
+    },
+    {
+      "slug": "2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted",
+      "title": "The Stoic Morning Mistake That Keeps You Exhausted",
+      "status": "scheduled",
+      "book": "meditations",
+      "chapter": 5,
+      "made_at": "2026-12-31T11:11:06+00:00",
+      "issue": 23,
+      "release": "video-2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted",
+      "youtube_id": "CdtN-WrKyZc",
+      "publish_at": "2027-01-01T15:00:00+00:00",
+      "posted_at": "",
+      "delete_on": ""
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2026-12",
-    "used": 282,
+    "used": 284,
     "budget": 1000,
     "per_video": 33,
     "measured": true,
     "by_workflow": {
-      "produce": 282
+      "produce": 284
     }
   }
 }
