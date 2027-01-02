@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:08:23+00:00",
+  "updated": "2027-01-02T10:26:29+00:00",
   "mode": "auto",
   "schedule": {
     "make_days": [
@@ -362,7 +362,7 @@
     {
       "slug": "2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted",
       "title": "The Stoic Morning Mistake That Keeps You Exhausted",
-      "status": "scheduled",
+      "status": "posted",
       "book": "meditations",
       "chapter": 5,
       "made_at": "2026-12-31T11:11:06+00:00",
@@ -370,19 +370,19 @@
       "release": "video-2026-12-31-the-stoic-morning-mistake-that-keeps-you-exhausted",
       "youtube_id": "CdtN-WrKyZc",
       "publish_at": "2027-01-01T15:00:00+00:00",
-      "posted_at": "",
-      "delete_on": ""
+      "posted_at": "2027-01-01T15:00:00+00:00",
+      "delete_on": "2027-01-08T15:00:00+00:00"
     }
   ],
   "needs": [],
   "minutes": {
     "month": "2027-01",
-    "used": 1,
+    "used": 2,
     "budget": 1000,
     "per_video": 120,
     "measured": false,
     "by_workflow": {
-      "produce": 1
+      "produce": 2
     }
   }
 }
